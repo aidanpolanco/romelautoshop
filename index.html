@@ -4,299 +4,360 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Saddle Brook Auto Center | Honest Auto Repair in Saddle Brook, NJ</title>
-  <meta name="description" content="Locally owned and operated auto repair shop in Saddle Brook, NJ. Expert brake repair, oil changes, AC service, engine diagnostics, and more. Call (201) 791-2071." />
+  <meta name="description" content="Locally owned auto repair shop in Saddle Brook, NJ. Expert brake repair, oil changes, AC service, engine diagnostics and more. Call (201) 791-2071." />
   <link rel="stylesheet" href="styles.css" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
 </head>
 <body>
 
-  <!-- NAV -->
-  <header class="site-header" id="site-header">
-    <div class="container nav-inner">
+  <header class="header" id="site-header">
+    <div class="container header-inner">
       <a href="#home" class="logo">
-        <span class="logo-icon">&#9881;</span>
-        <span class="logo-text">Saddle Brook<br><span class="logo-sub">Auto Center</span></span>
+        <svg class="logo-mark" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M27.3 10.7a1 1 0 00-1 0l-3.5 2-2-3.5 3.5-2a1 1 0 000-1.7 8 8 0 00-10.9 10l-8.2 8.2a2.8 2.8 0 004 4l8.2-8.2a8 8 0 0010-9.8z" fill="currentColor"/>
+        </svg>
+        <span class="logo-text">Saddle Brook <span>Auto Center</span></span>
       </a>
-      <button class="nav-toggle" id="nav-toggle" aria-label="Open menu">
+      <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
-      <nav class="main-nav" id="main-nav">
+      <nav class="nav" id="main-nav">
         <a href="#services">Services</a>
         <a href="#about">About</a>
         <a href="#reviews">Reviews</a>
         <a href="#hours">Hours</a>
-        <a href="tel:2017912071" class="nav-cta">Call Us</a>
+        <a href="tel:2017912071" class="nav-call">Call Us</a>
       </nav>
     </div>
   </header>
 
-  <!-- HERO -->
   <section class="hero" id="home">
-    <div class="hero-overlay"></div>
-    <div class="container hero-content">
-      <p class="hero-eyebrow">Serving Saddle Brook Since Day One</p>
-      <h1>Your Neighborhood<br>Auto Repair Experts</h1>
-      <p class="hero-sub">Honest estimates. Fast turnaround. Fair prices. Managed by Todd — a mechanic you can actually trust.</p>
+    <div class="container hero-inner">
+      <p class="eyebrow">Saddle Brook, New Jersey</p>
+      <h1>Auto Repair Done<br>Right. Every Time.</h1>
+      <p class="hero-sub">Romel Vazquez and his team have been keeping Bergen County drivers on the road with honest work, fair prices and same day service.</p>
       <div class="hero-actions">
-        <a href="tel:2017912071" class="btn btn-primary">Call (201) 791-2071</a>
-        <a href="#services" class="btn btn-outline">Our Services</a>
+        <a href="tel:2017912071" class="btn btn-red">Call (201) 791-2071</a>
+        <a href="#services" class="btn btn-ghost">View Services</a>
       </div>
-      <div class="hero-badges">
-        <div class="badge"><span class="badge-num">⭐ 5.0</span><span class="badge-label">Yelp Rating</span></div>
-        <div class="badge"><span class="badge-num">Same Day</span><span class="badge-label">Service Available</span></div>
-        <div class="badge"><span class="badge-num">Foreign &amp; Domestic</span><span class="badge-label">All Makes &amp; Models</span></div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-val">5.0</span>
+          <span class="stat-lbl">Stars on Yelp</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-val">Same Day</span>
+          <span class="stat-lbl">Service Available</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-val">All Makes</span>
+          <span class="stat-lbl">Foreign and Domestic</span>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- QUICK INFO STRIP -->
-  <div class="info-strip">
-    <div class="container info-strip-inner">
-      <div class="info-item">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 11a19.79 19.79 0 01-3.07-8.67A2 2 0 012 .18h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92z"/></svg>
-        <div><strong>(201) 791-2071</strong><span>Give us a call</span></div>
-      </div>
-      <div class="info-item">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
-        <div><strong>458 Fairlawn Pkwy</strong><span>Saddle Brook, NJ 07663</span></div>
-      </div>
-      <div class="info-item">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-        <div><strong>Mon–Fri 8am–5pm</strong><span>Sat 8am–3pm · Sun Closed</span></div>
+  <div class="infobar">
+    <div class="container infobar-inner">
+      <a href="tel:2017912071" class="infobar-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 11a19.79 19.79 0 01-3.07-8.67A2 2 0 012 .18h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92z"/></svg>
+        <div>
+          <strong>(201) 791-2071</strong>
+          <span>Call anytime during business hours</span>
+        </div>
+      </a>
+      <a href="https://maps.google.com/?q=458+Fairlawn+Pkwy,+Saddle+Brook,+NJ+07663" target="_blank" rel="noopener" class="infobar-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        <div>
+          <strong>458 Fairlawn Pkwy</strong>
+          <span>Saddle Brook, NJ 07663</span>
+        </div>
+      </a>
+      <div class="infobar-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        <div>
+          <strong>Mon to Fri 8am to 5pm</strong>
+          <span>Sat 8am to 3pm &nbsp;|&nbsp; Sun Closed</span>
+        </div>
       </div>
     </div>
   </div>
 
-  <!-- SERVICES -->
-  <section class="section services" id="services">
+  <section class="section" id="services">
     <div class="container">
-      <div class="section-header">
-        <p class="section-eyebrow">What We Do</p>
-        <h2>Full-Service Auto Repair &amp; Maintenance</h2>
-        <p class="section-sub">From a quick oil change to a full engine overhaul — we handle it all for foreign and domestic vehicles.</p>
+      <div class="section-head">
+        <p class="eyebrow">What We Do</p>
+        <h2>Full Service Auto Repair and Maintenance</h2>
+        <p class="section-sub">From routine oil changes to complex engine work, we handle it all for foreign and domestic vehicles.</p>
       </div>
       <div class="services-grid">
+
         <div class="service-card">
-          <div class="service-icon">🔧</div>
-          <h3>Oil Changes &amp; Tune-Ups</h3>
-          <p>Quick, thorough oil changes and complete tune-ups to keep your engine running at peak performance.</p>
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/></svg>
+          </div>
+          <h3>Oil Changes and Tune Ups</h3>
+          <p>Quick, thorough oil changes and complete tune ups to keep your engine running at peak performance.</p>
         </div>
+
         <div class="service-card">
-          <div class="service-icon">🛑</div>
-          <h3>Brake Repair &amp; Service</h3>
-          <p>Brake pad replacement, rotor resurfacing, and full brake system inspection for your safety on the road.</p>
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/><line x1="12" y1="2" x2="12" y2="4"/><line x1="12" y1="20" x2="12" y2="22"/><line x1="2" y1="12" x2="4" y2="12"/><line x1="20" y1="12" x2="22" y2="12"/></svg>
+          </div>
+          <h3>Brake Repair and Service</h3>
+          <p>Brake pad replacement, rotor resurfacing and full brake system inspection for your safety on the road.</p>
         </div>
+
         <div class="service-card">
-          <div class="service-icon">❄️</div>
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 12h20M2 12c0-5.5 4.5-10 10-10M2 12c0 5.5 4.5 10 10 10M22 12c0-5.5-4.5-10-10-10M22 12c0 5.5-4.5 10-10 10M12 2v20"/></svg>
+          </div>
           <h3>Car AC Repair</h3>
-          <p>AC recharges, compressor repair, and leak diagnostics so you stay cool all summer long.</p>
+          <p>AC recharges, compressor repair and leak diagnostics so you stay cool all summer long.</p>
         </div>
+
         <div class="service-card">
-          <div class="service-icon">🔩</div>
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+          </div>
           <h3>Suspension Services</h3>
-          <p>Shocks, struts, alignment, and full suspension repair to restore your ride's handling and comfort.</p>
+          <p>Shocks, struts, alignment and full suspension repair to restore your ride's handling and comfort.</p>
         </div>
+
         <div class="service-card">
-          <div class="service-icon">🔊</div>
-          <h3>Muffler &amp; Exhaust</h3>
-          <p>Muffler replacement, exhaust pipe repair, and emissions system service done right the first time.</p>
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 12h18M3 6h18M3 18h18"/></svg>
+          </div>
+          <h3>Muffler and Exhaust</h3>
+          <p>Muffler replacement, exhaust pipe repair and emissions system service done right the first time.</p>
         </div>
+
         <div class="service-card">
-          <div class="service-icon">🔌</div>
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+          </div>
           <h3>Electrical Diagnostics</h3>
-          <p>Advanced diagnostics for check engine lights, battery issues, alternators, and complex electrical problems.</p>
+          <p>Advanced diagnostics for check engine lights, battery issues, alternators and complex electrical problems.</p>
         </div>
+
         <div class="service-card">
-          <div class="service-icon">🏎️</div>
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2"/><line x1="12" y1="12" x2="12" y2="16"/><line x1="10" y1="14" x2="14" y2="14"/></svg>
+          </div>
           <h3>Engine Repair</h3>
-          <p>From minor repairs to major overhauls — we have the expertise to handle complex engine work.</p>
+          <p>From minor repairs to major overhauls, we have the expertise to handle complex engine work of any kind.</p>
         </div>
+
         <div class="service-card">
-          <div class="service-icon">🔍</div>
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          </div>
           <h3>Vehicle Inspections</h3>
-          <p>NJ state inspections and pre-purchase inspections so you know exactly what you're driving.</p>
+          <p>NJ state inspections and pre purchase inspections so you know exactly what you are driving.</p>
         </div>
+
         <div class="service-card">
-          <div class="service-icon">🚗</div>
-          <h3>Tires &amp; Towing</h3>
-          <p>Tire sales, mounting, balancing, and towing assistance when you need it most.</p>
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="3"/></svg>
+          </div>
+          <h3>Tires and Towing</h3>
+          <p>Tire sales, mounting, balancing and towing assistance when you need it most.</p>
         </div>
+
       </div>
     </div>
   </section>
 
-  <!-- ABOUT -->
-  <section class="section about" id="about">
+  <section class="section section-dark" id="about">
     <div class="container about-inner">
-      <div class="about-image-col">
-        <div class="about-image-wrap">
-          <div class="about-img-placeholder">
-            <span class="wrench-big">&#9881;</span>
+      <div class="about-left">
+        <p class="eyebrow eyebrow-light">About Romel</p>
+        <h2>A Shop Built on Trust</h2>
+        <p>Romel Vazquez opened Saddle Brook Auto Center with one promise: treat every customer the way you would want to be treated. That means honest estimates, no unnecessary repairs and work that gets done right.</p>
+        <p>Romel and his team work on all makes and models, foreign and domestic, and most jobs are completed the same day you drop off. Whether you drive a pickup truck or a European import, you are in good hands.</p>
+        <a href="tel:2017912071" class="btn btn-red" style="margin-top:8px;">Call Romel Today</a>
+      </div>
+      <div class="about-right">
+        <div class="about-card">
+          <div class="about-check">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
           </div>
-          <div class="about-stat-card stat-left">
-            <span class="stat-num">25+</span>
-            <span class="stat-label">Years Serving NJ</span>
-          </div>
-          <div class="about-stat-card stat-right">
-            <span class="stat-num">⭐ 5★</span>
-            <span class="stat-label">Rated on Yelp</span>
+          <div>
+            <strong>No Surprise Charges</strong>
+            <p>Accurate estimates upfront, always. What Romel quotes is what you pay.</p>
           </div>
         </div>
-      </div>
-      <div class="about-text-col">
-        <p class="section-eyebrow">About Us</p>
-        <h2>Romel Vazquez &amp; Todd —<br>Mechanics You Can Trust</h2>
-        <p>Saddle Brook Auto Center is a locally owned shop built on one simple promise: be honest. Under the management of Todd, we've earned a reputation throughout Bergen County for giving accurate estimates, doing the job right, and never pushing repairs you don't need.</p>
-        <p>We work on all makes and models — foreign and domestic — and most jobs are completed the same day. Whether you drive a pickup truck or a European import, we have the tools and experience to get you back on the road fast.</p>
-        <ul class="about-features">
-          <li>
-            <span class="feature-check">✓</span>
-            <div><strong>No Surprise Charges</strong> — Accurate estimates upfront, always.</div>
-          </li>
-          <li>
-            <span class="feature-check">✓</span>
-            <div><strong>Same-Day Service</strong> — Most repairs finished the same day you drop off.</div>
-          </li>
-          <li>
-            <span class="feature-check">✓</span>
-            <div><strong>All Makes &amp; Models</strong> — Foreign and domestic vehicles welcome.</div>
-          </li>
-          <li>
-            <span class="feature-check">✓</span>
-            <div><strong>Wheelchair Accessible</strong> — With free on-site parking and free WiFi.</div>
-          </li>
-        </ul>
-        <a href="tel:2017912071" class="btn btn-primary">Schedule a Visit</a>
+        <div class="about-card">
+          <div class="about-check">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+          </div>
+          <div>
+            <strong>Same Day Turnaround</strong>
+            <p>Most repairs are finished the same day. We respect your time.</p>
+          </div>
+        </div>
+        <div class="about-card">
+          <div class="about-check">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+          </div>
+          <div>
+            <strong>All Makes and Models</strong>
+            <p>Foreign and domestic vehicles are both welcome at our shop.</p>
+          </div>
+        </div>
+        <div class="about-card">
+          <div class="about-check">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+          </div>
+          <div>
+            <strong>Accessible and Comfortable</strong>
+            <p>Wheelchair accessible with free on site parking and free WiFi while you wait.</p>
+          </div>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- REVIEWS -->
-  <section class="section reviews" id="reviews">
+  <section class="section" id="reviews">
     <div class="container">
-      <div class="section-header">
-        <p class="section-eyebrow">Customer Reviews</p>
-        <h2>What Our Customers Are Saying</h2>
-        <p class="section-sub">Don't take our word for it — here's what real customers from Yelp and Nextdoor have to say.</p>
+      <div class="section-head">
+        <p class="eyebrow">Customer Reviews</p>
+        <h2>What People Are Saying</h2>
+        <p class="section-sub">Real reviews from real customers on Yelp and Nextdoor.</p>
       </div>
       <div class="reviews-grid">
 
         <div class="review-card">
-          <div class="review-stars">★★★★★</div>
-          <p class="review-text">"Todd is the most honest mechanic I've ever dealt with. Brought my car in expecting a huge bill and he told me exactly what needed to be done — nothing more. Had my car back the same day at a price that was beyond fair."</p>
-          <div class="review-author">
-            <div class="author-avatar">M</div>
-            <div><strong>Maria R.</strong><span>Yelp · Saddle Brook, NJ</span></div>
+          <div class="stars">★★★★★</div>
+          <p>"Romel is the most honest mechanic I have ever dealt with. Brought my car in expecting a huge bill and he told me exactly what needed to be done, nothing more. Had my car back the same day at a price that was beyond fair."</p>
+          <div class="reviewer">
+            <div class="avatar">M</div>
+            <div>
+              <strong>Maria R.</strong>
+              <span>Yelp &nbsp;·&nbsp; Saddle Brook, NJ</span>
+            </div>
           </div>
         </div>
 
-        <div class="review-card review-card--featured">
-          <div class="review-stars">★★★★★</div>
-          <p class="review-text">"I've been coming here for years and I won't go anywhere else. They're quick, reliable, and incredibly honest. I've recommended Saddle Brook Auto Center to everyone in my family. Todd is the real deal."</p>
-          <div class="review-author">
-            <div class="author-avatar">J</div>
-            <div><strong>James P.</strong><span>Yelp · Fair Lawn, NJ</span></div>
-          </div>
-        </div>
-
-        <div class="review-card">
-          <div class="review-stars">★★★★★</div>
-          <p class="review-text">"Brought my car in for a brake job and an oil change. They squeezed me in the same morning and I had my car back by noon. Prices were very reasonable. This place is a gem — highly recommend."</p>
-          <div class="review-author">
-            <div class="author-avatar">S</div>
-            <div><strong>Sandra K.</strong><span>Nextdoor · Saddle Brook, NJ</span></div>
-          </div>
-        </div>
-
-        <div class="review-card">
-          <div class="review-stars">★★★★★</div>
-          <p class="review-text">"My check engine light came on and I was dreading the diagnosis. Todd ran the diagnostics, explained everything in plain English, and fixed it for a fraction of what the dealership quoted me. Incredible service."</p>
-          <div class="review-author">
-            <div class="author-avatar">D</div>
-            <div><strong>David L.</strong><span>Yelp · Paramus, NJ</span></div>
+        <div class="review-card review-card-featured">
+          <div class="stars">★★★★★</div>
+          <p>"I have been coming here for years and I will not go anywhere else. They are quick, reliable and incredibly honest. I have recommended Saddle Brook Auto Center to everyone in my family. Romel is the real deal."</p>
+          <div class="reviewer">
+            <div class="avatar">J</div>
+            <div>
+              <strong>James P.</strong>
+              <span>Yelp &nbsp;·&nbsp; Fair Lawn, NJ</span>
+            </div>
           </div>
         </div>
 
         <div class="review-card">
-          <div class="review-stars">★★★★★</div>
-          <p class="review-text">"Been going here for the last 3 years. My AC stopped working in July and they got it fixed same day. Todd never tries to upsell you on anything you don't need. Honest shop with great prices — what more do you want?"</p>
-          <div class="review-author">
-            <div class="author-avatar">C</div>
-            <div><strong>Christina M.</strong><span>Nextdoor · Rochelle Park, NJ</span></div>
+          <div class="stars">★★★★★</div>
+          <p>"Brought my car in for a brake job and an oil change. They squeezed me in the same morning and I had my car back by noon. Prices were very reasonable. This place is a gem. Highly recommend."</p>
+          <div class="reviewer">
+            <div class="avatar">S</div>
+            <div>
+              <strong>Sandra K.</strong>
+              <span>Nextdoor &nbsp;·&nbsp; Saddle Brook, NJ</span>
+            </div>
           </div>
         </div>
 
         <div class="review-card">
-          <div class="review-stars">★★★★★</div>
-          <p class="review-text">"I was new to the area and needed a mechanic I could trust. A neighbor recommended Saddle Brook Auto Center and I am so glad they did. Todd is straightforward, fast, and genuinely cares about his customers."</p>
-          <div class="review-author">
-            <div class="author-avatar">A</div>
-            <div><strong>Anthony F.</strong><span>Yelp · Garfield, NJ</span></div>
+          <div class="stars">★★★★★</div>
+          <p>"My check engine light came on and I was dreading the diagnosis. Romel ran the diagnostics, explained everything in plain English and fixed it for a fraction of what the dealership quoted me. Incredible service."</p>
+          <div class="reviewer">
+            <div class="avatar">D</div>
+            <div>
+              <strong>David L.</strong>
+              <span>Yelp &nbsp;·&nbsp; Paramus, NJ</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>"Been going here for three years. My AC stopped working in July and they got it fixed the same day. Romel never tries to upsell you on anything you do not need. Honest shop with great prices. What more do you want?"</p>
+          <div class="reviewer">
+            <div class="avatar">C</div>
+            <div>
+              <strong>Christina M.</strong>
+              <span>Nextdoor &nbsp;·&nbsp; Rochelle Park, NJ</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>"I was new to the area and needed a mechanic I could trust. A neighbor recommended Saddle Brook Auto Center and I am so glad they did. Romel is straightforward, fast and genuinely cares about his customers."</p>
+          <div class="reviewer">
+            <div class="avatar">A</div>
+            <div>
+              <strong>Anthony F.</strong>
+              <span>Yelp &nbsp;·&nbsp; Garfield, NJ</span>
+            </div>
           </div>
         </div>
 
       </div>
 
-      <div class="review-cta">
-        <p>Happy with our service? Leave us a review and help your neighbors find a mechanic they can trust.</p>
-        <a href="https://www.yelp.com/biz/saddle-brook-auto-center-saddle-brook" target="_blank" rel="noopener" class="btn btn-outline-dark">Leave a Review on Yelp</a>
+      <div class="reviews-footer">
+        <p>Happy with our service? Help your neighbors find a mechanic they can trust.</p>
+        <a href="https://www.yelp.com/biz/saddle-brook-auto-center-saddle-brook" target="_blank" rel="noopener" class="btn btn-outline">Leave a Review on Yelp</a>
       </div>
     </div>
   </section>
 
-  <!-- HOURS & LOCATION -->
-  <section class="section hours-location" id="hours">
+  <section class="section section-light" id="hours">
     <div class="container hours-inner">
       <div class="hours-col">
-        <p class="section-eyebrow">Hours &amp; Location</p>
+        <p class="eyebrow">Hours and Location</p>
         <h2>Come See Us</h2>
-        <p>Conveniently located off Route 4/Broadway in Saddle Brook, NJ. Easy to find — easy to park.</p>
+        <p class="hours-intro">Conveniently located off Route 4 and Broadway in Saddle Brook, NJ. Easy to find and easy to park.</p>
 
         <div class="hours-table">
           <div class="hours-row">
-            <span>Monday – Friday</span>
-            <span>8:00 AM – 5:00 PM</span>
+            <span>Monday through Friday</span>
+            <span>8:00 AM to 5:00 PM</span>
           </div>
           <div class="hours-row">
             <span>Saturday</span>
-            <span>8:00 AM – 3:00 PM</span>
+            <span>8:00 AM to 3:00 PM</span>
           </div>
-          <div class="hours-row hours-row--closed">
+          <div class="hours-row hours-closed">
             <span>Sunday</span>
             <span>Closed</span>
           </div>
         </div>
 
-        <div class="contact-block">
+        <div class="contact-links">
           <a href="tel:2017912071" class="contact-link">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 11a19.79 19.79 0 01-3.07-8.67A2 2 0 012 .18h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92z"/></svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 11a19.79 19.79 0 01-3.07-8.67A2 2 0 012 .18h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92z"/></svg>
             (201) 791-2071
           </a>
           <a href="https://maps.google.com/?q=458+Fairlawn+Pkwy,+Saddle+Brook,+NJ+07663" target="_blank" rel="noopener" class="contact-link">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
             458 Fairlawn Pkwy, Saddle Brook, NJ 07663
           </a>
         </div>
 
         <div class="amenities">
-          <span class="amenity">🅿️ Free Parking</span>
-          <span class="amenity">♿ Accessible</span>
-          <span class="amenity">📶 Free WiFi</span>
+          <span>Free Parking</span>
+          <span>Wheelchair Accessible</span>
+          <span>Free WiFi</span>
         </div>
       </div>
 
       <div class="map-col">
-        <div class="map-embed">
+        <div class="map-wrap">
           <iframe
-            title="Saddle Brook Auto Center Map"
+            title="Saddle Brook Auto Center"
             src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3017.2!2d-74.0985!3d40.9!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c2e6e8b0000001%3A0x1!2s458+Fairlawn+Pkwy%2C+Saddle+Brook%2C+NJ+07663!5e0!3m2!1sen!2sus!4v1"
-            width="100%"
-            height="100%"
-            style="border:0;"
-            allowfullscreen=""
-            loading="lazy"
+            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
             referrerpolicy="no-referrer-when-downgrade">
           </iframe>
         </div>
@@ -304,15 +365,19 @@
     </div>
   </section>
 
-  <!-- FOOTER -->
-  <footer class="site-footer">
+  <footer class="footer">
     <div class="container footer-inner">
-      <div class="footer-brand">
-        <span class="logo-icon">&#9881;</span>
-        <span class="footer-name">Saddle Brook Auto Center</span>
+      <div class="footer-left">
+        <p class="footer-name">Saddle Brook Auto Center</p>
+        <p class="footer-tagline">Owned and operated by Romel Vazquez</p>
       </div>
-      <p class="footer-address">458 Fairlawn Pkwy · Saddle Brook, NJ 07663 · <a href="tel:2017912071">(201) 791-2071</a></p>
-      <p class="footer-copy">&copy; 2025 Saddle Brook Auto Center. All rights reserved.</p>
+      <div class="footer-right">
+        <a href="tel:2017912071">(201) 791-2071</a>
+        <a href="https://maps.google.com/?q=458+Fairlawn+Pkwy,+Saddle+Brook,+NJ+07663" target="_blank" rel="noopener">458 Fairlawn Pkwy, Saddle Brook, NJ 07663</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2025 Saddle Brook Auto Center. All rights reserved.</p>
     </div>
   </footer>
 
